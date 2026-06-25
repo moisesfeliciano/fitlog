@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html class="no-js" lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>Nova - Bootstrap 5 Template</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <!-- Place favicon.ico in the root directory -->
+
+    <!-- ========================= CSS here ========================= -->
+    <link rel="stylesheet" href="{% static 'css/bootstrap-5.0.0-beta1.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/LineIcons.2.0.css' %}"/>
+    <link rel="stylesheet" href="{% static 'css/tiny-slider.css' %}"/>
+    <link rel="stylesheet" href="{% static 'css/animate.css' %}"/>
+    <link rel="stylesheet" href="{% static 'css/lindy-uikit.css' %}"/> 
+
+    <style>
+      /* Garante que as imagens dentro dos serviços não ultrapassem o contêiner */
+      .single-servicos .content img {
+        max-width: 100%;
+        height: auto; /* Mantém a proporção da imagem */
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+
+      .img-bg {
+        background-image: url("{% static 'img/hero/hero-5/hero-img.png' %}");
+        background-size: cover;
+        background-position: center;
+      }
+      
+      html {
+        scroll-behavior: smooth;
+      }
+
+     
+
+    </style>
+  </head>
+  <body>
+    <!--[if lte IE 9]>
+      <p class="browserupgrade">
+        You are using an <strong>outdated</strong> browser. Please
+        <a href="https://browsehappy.com/">upgrade your browser</a> to improve
+        your experience and security.
+      </p>
+    <![endif]-->
+
+    <!-- ========================= preloader start ========================= -->
+    <div class="preloader">
+      <div class="loader">
+        <div class="spinner">
+          <div class="spinner-container">
+            <div class="spinner-rotator">
+              <div class="spinner-left">
+                <div class="spinner-circle"></div>
+              </div>
+              <div class="spinner-right">
+                <div class="spinner-circle"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- ========================= preloader end ========================= -->
+
+    <!-- ========================= hero-section-wrapper-5 start ========================= -->
+    <section id="home" class="hero-section-wrapper-5">
+
+      <!-- ========================= header-6 start ========================= -->
+      <header class="header header-6">
+        <div class="navbar-area">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-lg-12">
+                <nav class="navbar navbar-expand-lg">
+                  <a class="navbar-brand" href="index.html">
+                    <img src="{% static 'img/logo/logo.png' %}" alt="Logo" />
+                  </a>
+                  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent6" aria-controls="navbarSupportedContent6" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                    <span class="toggler-icon"></span>
+                  </button>
+  
+                  <div class="collapse navbar-collapse sub-menu-bar" id="navbarSupportedContent6">
+                    <ul id="nav6" class="navbar-nav ms-auto">
+                      <li class="nav-item">
+                        <a class="page-scroll active" href="#home">Principal</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#servicos">Serviços</a>
+                      </li>
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#quemsomos">Quem somos</a>
+                      </li>
+
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#solucoes">Soluções</a>
+                      </li>
+
+                      <li class="nav-item">
+                        <a class="page-scroll" href="blog">Blog</a>
+                      </li>
+
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#clients">Clientes</a>
+                      </li>
+
+                      <li class="nav-item">
+                        <a class="page-scroll" href="#contact">Contato</a>
+                      </li>
+                    </ul>
+                  </div>
+                  
+                  <!-- navbar collapse -->
+                </nav>
+                <!-- navbar -->
+              </div>
+            </div>
+            <!-- row -->
+          </div>
+          <!-- container -->
+        </div>
+        <!-- navbar area -->
+      </header>
+      <!-- ========================= header-6 end ========================= -->
+
+      <!-- ========================= hero-5 start ========================= -->
+      <div class="hero-section hero-style-5 img-bg">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6" >
+              <div class="hero-content-wrapper" >
+                <h2 class="mb-30 wow fadeInUp" data-wow-delay=".2s">Somos a FitLog, o melhor caminho para a sua encomenda.</h2>
+                <h5 class="mb-30 wow fadeInUp" data-wow-delay=".4s" style="color:rgb(245, 241, 241);">Não somos apenas uma empresa de logística; somos 
+                  parceiros estratégicos do seu negócio. Contamos com uma frota moderna, 
+									motoristas altamente qualificados e uma equipe de suporte pronta para agir com rapidez e transparência.</h5>
+                <!--<a href="#0" class="button button-lg radius-50 wow fadeInUp" data-wow-delay=".6s">Get Started <i class="lni lni-chevron-right"></i> </a>-->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- ========================= hero-5 end ========================= -->
+
+    </section>
+    <!-- ========================= hero-section-wrapper-6 end ========================= -->
+
+    <!-- ========================= servicos style-5 start ========================= -->
+    <section id="servicos" class="servicos-section servicos-style-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-8">
+            <div class="section-title text-center mb-60">
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">Serviços</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Utilizamos tecnologia de ponta para monitoramento e gerenciamento de riscos, 
+									garantindo que você saiba exatamente onde sua carga está, em tempo real!</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Carga Fracionada (LTL)</h5>
+<img src="{% static 'img/sevices/p6.jpg' %}" alt="Serviço de Carga Fracionada" />
+                <p>Transporte de pequenas cargas com economia e máxima segurança.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Transporte Expresso</h5>
+<img src="{% static 'img/sevices/p7.jpg' %}" alt="Serviço de Transporte Expresso" />
+                <p>Agilidade e prioridade total para suas entregas mais urgentes.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Distribuição</h5>
+<img src="{% static 'img/sevices/p8.jpg' %}" alt="Distribuição Logística estratégica" />
+                <p>Entrega estratégica de mercadorias em diversos pontos comerciais.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Armazenagem (LTL)</h5>
+<img src="{% static 'img/sevices/p8.jpg' %}" alt="Gestão de Armazenagem e Estoque" />
+                <p>Depósito seguro e organizado para a gestão eficiente do seu estoque.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Logística Reversa</h5>
+<img src="{% static 'img/sevices/p10.jpg' %}" alt="Processo de Logística Reversa" />
+                <p>Processo otimizado para o retorno e pós-venda de produtos.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="single-servicos wow fadeInUp" data-wow-delay=".2s">
+              <div class="content">
+                <h5>Coleta</h5>
+<img src="{% static 'img/sevices/p11.jpg' %}" alt="Coleta e Retirada de Encomendas" />
+                <p>Retirada pontual de encomendas diretamente em sua unidade.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- ========================= servicos style-5 end ========================= -->
+
+    <!-- ========================= quemsomos style-4 start ========================= -->
+    <section id="quemsomos" class="quemsomos-section quemsomos-style-4">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-5 col-lg-6">
+            <div class="quemsomos-content-wrapper">
+              <div class="section-title mb-30">
+                <h3 class="mb-25 wow fadeInUp" data-wow-delay=".2s">Quem Somos</h3>
+                <h5 class="wow fadeInUp" data-wow-delay=".3s">Profissionalismo e Capacitação – O Diferencial da Transportadora FitLog</h5>
+                <p></p>
+              </div>
+              <ul>
+                <li class="wow fadeInUp" data-wow-delay=".35s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  Valorizamos o capital humano como um dos principais 
+                  pilares do nosso sucesso.
+                </li>
+                <li class="wow fadeInUp" data-wow-delay=".4s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  Nossos colaboradores são altamente treinados 
+							    e capacitados para atuar em todas as etapas do processo logístico.
+                </li>
+                <li class="wow fadeInUp" data-wow-delay=".45s">
+                  <i class="lni lni-checkmark-circle"></i>
+                  Esse comprometimento com a capacitação contínua reflete diretamente na qualidade e segurança das entregas, garantindo que cada serviço contratado seja executado com excelência.
+                </li>
+              </ul>
+              <a href="#0" class="button button-lg radius-10 wow fadeInUp" data-wow-delay=".5s">Leia Mais</a>
+            </div>
+          </div>
+          <div class="col-xl-7 col-lg-6">
+            <div class="quemsomos-image text-lg-right wow fadeInUp" data-wow-delay=".5s">
+              <img src="{% static 'img/quemsomos/quemsomos-4/quemsomos-img.png' %}" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= quemsomos style-4 end ========================= -->
+
+    <!-- ========================= solucoes style-4 start ========================= -->
+    <section id="solucoes" class="solucoes-section solucoes-style-4 bg-light">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-5 col-lg-6">
+            <div class="section-title mb-60">
+              <h3 class="mb-15 wow fadeInUp" data-wow-delay=".2s">Soluções</h3>
+              <p class="wow fadeInUp" data-wow-delay=".4s">Soluções em transportes e logística englobam tecnologias, infraestruturas e estratégias focadas em otimizar o fluxo de mercadorias!</p>
+            </div>
+          </div>
+          <div class="col-xl-7 col-lg-6">
+            <div class="solucoes-active-wrapper wow fadeInUp" data-wow-delay=".4s">
+              <div class="solucoes-active">
+                <div class="single-solucoes-wrapper">
+                  <div class="single-solucoes">
+                    <h6>Rodoviário</h6>
+                    <h4>Estratégias</h4>
+                    <h3>Logística</h3>
+                    <ul>
+                      <li>Flexibilidae</li>
+                      <li>Capilaridade</li>
+                      <li>Porta-a-porta</li>
+                      <li>Operacional</li>
+                    </ul>
+                    <a href="#0" class="button radius-30">Saiba mais</a>
+                  </div>
+                </div>
+                <div class="single-solucoes-wrapper">
+                  <div class="single-solucoes">
+                    <h6>Aeroviárias</h6>
+                    <h4>Urgência</h4>
+                    <h3>Integração</h3>
+                    <ul>
+                      <li>Serviço Convencional</li>
+                      <li>Serviço Expresso</li>
+                      <li>Serviço Hotline</li>
+                      <li>Equipamentos</li>
+                    </ul>
+                    <a href="#0" class="button radius-30">Saiba mais</a>
+                  </div>
+                </div>
+                <div class="single-solucoes-wrapper">
+                  <div class="single-solucoes">
+                    <h6>Multimodal/Intermodal</h6>
+                    <h4>Contêineres</h4>
+                    <h3>Combinações</h3>
+                    <ul>
+                      <li>Rodoviário + Ferroviário</li>
+                      <li>Marítimo + Rodoviário</li>
+                      <li>SAquaviário + Rodoviário</li>
+                      <li>Aéreo + Rodoviário</li>
+                    </ul>
+                    <a href="#0" class="button radius-30">Saiba mais</a>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= solucoes style-4 end ========================= -->
+
+
+    <!-- ========================= clients-logo start ========================= -->
+    <section id="clients" class="clients-section pt-100 pb-100 clients-style-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="client-logo wow fadeInUp" data-wow-delay=".2s">
+              <img src="{% static 'img/clients/brands.svg' %}" alt="" class="w-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= clients-logo end ========================= -->
+
+
+    <!-- ========================= contact-style-3 start ========================= -->
+    <section id="contact" class="contact-section contact-style-3">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-xxl-5 col-xl-5 col-lg-7 col-md-10">
+            <div class="section-title text-center mb-50">
+              <h3 class="mb-15">Entre em contato</h3>
+              <p>Entre em contato e peça o seu orçamento!</p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-8">
+            <div class="contact-form-wrapper">
+              <form action="assets/php/contact.php" method="POST">
+                <div class="row">
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="name" name="name" class="form-input" placeholder="Nome">
+                      <i class="lni lni-user"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="email" id="email" name="email" class="form-input" placeholder="Email">
+                      <i class="lni lni-envelope"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="number" name="number" class="form-input" placeholder="Telefone">
+                      <i class="lni lni-phone"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="single-input">
+                      <input type="text" id="subject" name="subject" class="form-input" placeholder="Assunto">
+                      <i class="lni lni-text-format"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="single-input">
+                      <textarea name="message" id="message" class="form-input" placeholder="Mensagem" rows="6"></textarea>
+                      <i class="lni lni-comments-alt"></i>
+                    </div>
+                  </div>
+                  <div class="col-md-12">
+                    <div class="form-button">
+                      <button type="submit" class="button"> <i class="lni lni-telegram-original"></i> Enviar</button>
+                    </div>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+          </div>
+
+          <div class="col-lg-4">
+            <div class="left-wrapper">
+              <div class="row">
+                <div class="col-lg-12 col-md-6">
+                  <div class="single-item">
+                    <div class="icon">
+                      <i class="lni lni-phone"></i>
+                    </div>
+                    <div class="text">
+                      <p>0045939863784</p>
+                      <p>+004389478327</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="single-item">
+                    <div class="icon">
+                      <i class="lni lni-envelope"></i>
+                    </div>
+                    <div class="text">
+                      <p>seumail@gmail.com</p>
+                      <p>admin@yourwebsite.com</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="single-item">
+                    <div class="icon">
+                      <i class="lni lni-map-marker"></i>
+                    </div>
+                    <div class="text">
+                      <p>John's House, 13/5 Road, Sidny United State Of America</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ========================= contact-style-3 end ========================= -->
+
+    <!-- ========================= footer style-4 start ========================= -->
+    <footer class="footer footer-style-4">
+      <div class="container">
+        <div class="widget-wrapper">
+          <div class="row">
+            <div class="col-xl-3 col-lg-4 col-md-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".2s">
+                <div class="logo">
+                  <a href="#0"> <img src="{% static 'img/logo/logo.png' %}" alt=""> </a>
+                </div>
+                <p class="desc">Somos a FitLog, O melhor caminho para a sua encomenda.</p>
+                <ul class="socials">
+                  <li> <a href="#0"> <i class="lni lni-facebook-filled"></i> </a> </li>
+                  <li> <a href="#0"> <i class="lni lni-twitter-filled"></i> </a> </li>
+                  <li> <a href="#0"> <i class="lni lni-instagram-filled"></i> </a> </li>
+                  <li> <a href="#0"> <i class="lni lni-linkedin-original"></i> </a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-2 offset-xl-1 col-lg-2 col-md-6 col-sm-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".3s">
+                <h6>Links Rápidos</h6>
+                <ul class="links">
+                  <li> <a href="#home">Principal</a> </li>
+                  <li> <a href="#servicos">Serviços</a> </li>
+                  <li> <a href="#quemsomos">Quem Somos</a> </li>
+                  <li> <a href="#solucoes">Soluções</a> </li>
+                  <li> <a href="#contact">Contato</a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".4s">
+                <h6>Serviços</h6>
+                <ul class="links">
+                  <li> <a href="#0">Carga Fracionada </a> </li>
+                  <li> <a href="#0">Transporte Expresso</a> </li>
+                  <li> <a href="#0">Distribuição</a> </li>
+                  <li> <a href="#0">Armazenagem (LTL)</a> </li>
+                  <li> <a href="#0">Logística Reversa</a> </li>
+                  <li> <a href="#0">Coleta</a> </li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-xl-3 col-lg-3 col-md-6">
+              <div class="footer-widget wow fadeInUp" data-wow-delay=".5s">
+                <h6>Download App</h6>
+                <ul class="download-app">
+                  <li>
+                    <a href="#0">
+                      <span class="icon"><i class="lni lni-apple"></i></span>
+                      <span class="text">Download on the <b>App Store</b> </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="#0">
+                      <span class="icon"><i class="lni lni-play-store"></i></span>
+                      <span class="text">GET IT ON <b>Play Store</b> </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-wrapper wow fadeInUp" data-wow-delay=".2s">
+          <p>Criado por <a href="https://www.tecinfoweb.com.br" rel="nofollow" target="_blank">TECINFOWEB</a></p>
+        </div>
+      </div>
+    </footer>
+    <!-- ========================= footer style-4 end ========================= -->
+
+    <!-- ========================= scroll-top start ========================= -->
+    <a href="#" class="scroll-top"> <i class="lni lni-chevron-up"></i> </a>
+    <!-- ========================= scroll-top end ========================= -->
+		
+
+    <!-- ========================= JS here ========================= -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="{% static 'js/bootstrap-5.0.0-beta1.min.js' %}"></script>
+    <script src="{% static 'js/glightbox.min.js' %}"></script>
+    <script src="{% static 'js/tiny-slider.js' %}"></script>
+    <script src="{% static 'js/wow.min.js' %}"></script>
+    <script src="{% static 'js/main.js' %}"></script>
+  </body>
+</html>
